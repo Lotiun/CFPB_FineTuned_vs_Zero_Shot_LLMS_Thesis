@@ -1,0 +1,3 @@
+model,accuracy,precision,recall,f1_score,correct,total,timestamp,total_time_seconds,mean_time_per_prediction_seconds,cost_per_1000_classifications
+gpt-5.2,0.8732,0.8725,0.8732,0.872,4366,5000,2026-02-01 08:14:19,3484.23,0.6968,0.8640000000000001
+gpt-5-mini,0.843,0.8472,0.843,0.8432,4215,5000,,4360.0,0.872,0.118

@@ -1,0 +1,17 @@
+text,true_label,pred_label,latency,input_tokens,output_tokens
+On XX/XX/XXXX around XXXX I got into a taxi in XXX,1,Credit Card,0.4526,314,7
+The issue began in XX/XX/year> when I attempted to,1,Credit Card,0.8034,704,7
+I am submitting this complaint regarding multiple ,2,Credit Reporting,0.4012,473,7
+In accordance with the Fair Credit Reporting act X,3,Debt Collection,0.7393,194,7
+I keep receiving letters from collection agencies ,3,Debt Collection,0.4273,207,7
+I disputed two negative accounts off of my XXXX re,2,Credit Reporting,0.3933,207,7
+"On XX/XX/year>, we sold our primary residence whic",4,Mortgages,0.802,229,7
+In accordance with the Fair Credit Reporting act. ,2,Credit Reporting,0.4079,434,7
+I'm in disagreement with the account listed below ,2,Credit Reporting,0.6993,214,7
+Trans union have XXXX inquires on my credit report,2,Credit Reporting,0.4461,131,7
+I was a victim of data breach. Based on the inform,2,Credit Reporting,0.6363,182,7
+I am writing to formally raise a concern regarding,2,Mortgages,0.6498,577,7
+My wife XXXX XXXX XXXX opened an account with XXXX,2,Credit Reporting,0.6326,206,7
+A company called Sequium XXXX solutions. I have no,3,Debt Collection,0.4529,112,7
+Im contacting you because Ive found wrong and dama,2,Credit Reporting,0.4601,244,7
+This is a follow-up to my previous written dispute,2,Credit Reporting,0.5428,191,7

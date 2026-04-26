@@ -1,0 +1,3 @@
+model,accuracy,precision,recall,f1_score,correct,total,timestamp,cost_per_1000_classifications,total_time_seconds,mean_time_per_prediction_seconds
+claude-haiku-4-5-20251001,0.8564,0.8561,0.8564,0.855,4282,5000,2026-02-01 06:03:50,0.5623,5969.8,1.194
+claude-sonnet-4-20250514,0.8608,0.8614,0.8608,0.8582,4304,5000,2026-02-01 08:18:24,1.6138,8074.05,1.6148
